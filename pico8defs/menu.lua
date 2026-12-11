@@ -12,7 +12,7 @@
 ---When no label or function is supplied, the menu item is removed.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#MENUITEM)
----@param index integer 1~5, optionally OR'd with 0x300 / 0x7000 button masks
+---@param index integer? 1~5, optionally OR'd with 0x300 / 0x7000 button masks; nil inside a callback updates that callback's item
 ---@param label string? up to 16 characters long; nil removes the item
----@param callback fun(buttons: bitfield): boolean? return true to keep the pause menu open
+---@param callback (fun(buttons: bitfield): boolean?)? return true to keep the pause menu open
 function menuitem(index, label, callback) end

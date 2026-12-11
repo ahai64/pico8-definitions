@@ -4,7 +4,7 @@
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#TOSTR)
 ---@param val any
----@param format_flags integer?
+---@param format_flags integer|boolean? bitfield, or true for hexadecimal (same as 0x1)
 ---@return string
 function tostr(val, format_flags) end
 

@@ -299,15 +299,22 @@ function pal(p) end
 
 ---Set transparency for colour index to T (boolean) Transparency is observed by SPR(), SSPR(), MAP() AND TLINE()
 ---
----When C is the only parameter, it is treated as a bitfield used to set all 16 values.
----
 ---Return the previous transparency of the colour.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PALT)
 ---@param c integer
----@param t boolean?
+---@param t boolean
 ---@return boolean
 function palt(c, t) end
+
+---When C is the only parameter, it is treated as a bitfield used to set all 16 values.
+---
+---Return the previous transparency state(bitfield).
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PALT)
+---@param c bitfield
+---@return bitfield
+function palt(c) end
 
 ---PALT() resets to default: all colours opaque except colour 0
 ---
@@ -355,6 +362,6 @@ function sspr(sx, sy, sw, sh, dx, dy, dw, dh, flip_x, flip_y) end
 ---Returns the previous fill pattern.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#FILLP)
----@param p bitfield P is a bitfield in reading order starting from the highest bit.
+---@param p number? P is a bitfield in reading order starting from the highest bit. Fractional bits set transparency options. Omit to reset.
 ---@return number
 function fillp(p) end

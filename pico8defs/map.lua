@@ -28,6 +28,11 @@ function mset(x, y, val) end
 ---@param layers integer?
 function map(tile_x, tile_y, sx, sy, tile_w, tile_h, layers) end
 
+---Draw the entire map at screen position 0, 0.
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#MAP)
+function map() end
+
 ---Draw a textured line from (X0,Y0) to (X1,Y1), sampling colour values from the map.
 ---
 ---When LAYERS is specified, only sprites with matching flags are drawn (similar to MAP())

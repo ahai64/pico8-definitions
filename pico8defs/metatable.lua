@@ -3,8 +3,10 @@
 ---Set table TBL metatable to M
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SETMETATABLE)
----@param tbl table
----@param m table
+---@generic T: table
+---@param tbl T
+---@param m table?
+---@return T
 function setmetatable(tbl, m) end
 
 ---Return the current metatable for table TBL, or nil if none is set.

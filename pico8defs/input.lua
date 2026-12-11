@@ -18,10 +18,17 @@
 --- 5 X
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#BTN)
----@param b integer? button index 0..5; omit for the all-buttons bitfield
+---@param b integer button index 0..5
 ---@param pl integer? player index 0..7
----@return bitfield|boolean
+---@return boolean
 function btn(b, pl) end
+
+---With no parameters, returns a bitfield of all 12 button states for player 0 & 1
+---(P0: bits 0..5, P1: bits 8..13).
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#BTN)
+---@return bitfield
+function btn() end
 
 ---Returns true when a button is down AND it was not down the last frame.
 ---
@@ -43,7 +50,14 @@ function btn(b, pl) end
 --- 5 X
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#BTNP)
----@param b integer? button index 0..5; omit for the all-buttons bitfield
+---@param b integer button index 0..5
 ---@param pl integer? player index 0..7
----@return bitfield|boolean
+---@return boolean
 function btnp(b, pl) end
+
+---With no parameters, returns a bitfield of all 12 button states for player 0 & 1
+---(P0: bits 0..5, P1: bits 8..13).
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#BTNP)
+---@return bitfield
+function btnp() end
