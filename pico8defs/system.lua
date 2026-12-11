@@ -174,6 +174,73 @@ function t() end
 ---@return any
 function stat(x, y) end
 
+---Boolean system status:
+---```
+---30   True when a keypress is available
+---57   True when music is playing
+---110  True when in frame-by-frame mode
+---120  True when dropped file data is available (serial channel 0x800)
+---121  True when dropped image data is available (serial channel 0x802)
+---```
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
+---@param x 30|57|110|120|121
+---@return boolean
+function stat(x) end
+
+---True when the key with SDL scancode Y is pressed. // wiki
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
+---@param x 28
+---@param y integer scan code
+---@return boolean
+function stat(x, y) end
+
+---String system status:
+---```
+---4    Clipboard contents (after user has pressed CTRL-V)
+---6    Parameter string
+---31   Character returned by keyboard
+---124  Current working directory
+---```
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
+---@param x 4|6|31|124
+---@return string
+function stat(x) end
+
+---Current breadcrumb label (100) or BBS cart id (101), or nil
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
+---@param x 100|101
+---@return string?
+function stat(x) end
+
+---Site hostname (e.g. "www.lexaloffle.com"); 0 for local carts
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
+---@param x 102
+---@return string|0
+function stat(x) end
+
+---Fractional system status:
+---```
+---0    Memory usage (0..2048, KiB)
+---1    CPU used since last flip (1.0 == 100% CPU)
+---2    System CPU (work done in native/unseen code) // wiki
+---99   Raw Lua memory value (stat(0) without garbage collection)
+---```
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
+---@param x 0|1|2|99
+---@return number
+function stat(x) end
+
+---Whole-number system status: version and framerates, pause menu position, audio state,
+---mouse state, date and time, and audio buffer sizes. See STAT(X) for the full list.
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
+---@param x 5|7|8|9|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|32|33|34|35|36|37|38|39|46|47|48|49|50|51|52|53|54|55|56|80|81|82|83|84|85|90|91|92|93|94|95|108|109|111
+---@return integer
+function stat(x) end
+
 ---Special system command, where CMD_STR is a string:
 ---```
 ---"pause"         request the pause menu be opened
