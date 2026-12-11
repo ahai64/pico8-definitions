@@ -12,7 +12,7 @@ function cartdata(id) end
 ---Use this only after you have called CARTDATA()
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#DGET)
----@param index number
+---@param index integer
 ---@return number
 function dget(index) end
 
@@ -21,6 +21,6 @@ function dget(index) end
 ---Use this only after you have called CARTDATA()
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#DSET)
----@param index number
+---@param index integer
 ---@param value number
 function dset(index, value) end

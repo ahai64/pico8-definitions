@@ -43,5 +43,5 @@ function rawequal(tbl1, tbl2) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#RAWLEN)
 ---@param tbl table
----@return number
+---@return integer
 function rawlen(tbl) end

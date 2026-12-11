@@ -29,14 +29,14 @@ function mid(x, y, z) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#FLR)
 ---@param x any
----@return number
+---@return integer
 function flr(x) end
 
 ---Rounds x up to the nearest integer.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#CEIL)
 ---@param x number
----@return number
+---@return integer
 function ceil(x) end
 
 ---Returns the cosine of x.
@@ -79,7 +79,7 @@ function abs(x) end
 ---
 ---sgn(0) will return 1, not 0
 ---@param x number
----@return number
+---@return integer
 function sgn(x) end
 
 ---returns a random number n, 0 <= n < x.

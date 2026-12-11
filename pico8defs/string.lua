@@ -4,7 +4,7 @@
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#TOSTR)
 ---@param val any
----@param format_flags number?
+---@param format_flags integer?
 ---@return string
 function tostr(val, format_flags) end
 
@@ -12,7 +12,7 @@ function tostr(val, format_flags) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#TONUM)
 ---@param val any
----@param format_flags number?
+---@param format_flags integer?
 ---@return number
 function tonum(val, format_flags) end
 
@@ -28,9 +28,9 @@ function chr(val0, ...) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#ORD)
 ---@param str string
----@param index number?
----@param num_results number?
----@return number|nil ...
+---@param index integer?
+---@param num_results integer?
+---@return integer|nil ...
 function ord(str, index, num_results) end
 
 ---Grab a substring from string str, from pos0 up to and including pos1.
@@ -40,7 +40,7 @@ function ord(str, index, num_results) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SUB)
 ---@param str string
----@param pos0 number
+---@param pos0 integer
 ---@param pos1 any?
 ---@return string
 function sub(str, pos0, pos1) end
@@ -49,7 +49,7 @@ function sub(str, pos0, pos1) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SPLIT)
 ---@param str string
----@param separator string|number?
+---@param separator string|integer?
 ---@param convert_numbers boolean?
 ---@return table
 function split(str, separator, convert_numbers) end

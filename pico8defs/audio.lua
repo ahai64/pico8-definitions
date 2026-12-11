@@ -13,11 +13,11 @@
 ---Returns the channel index it was played on.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SFX)
----@param n number sfx index 0..63, or -1/-2 as a command
----@param channel number? 0..3, or -1/-2 for special behaviour
----@param offset number?
----@param length number?
----@return number channel index the sfx was played on
+---@param n integer sfx index 0..63, or -1/-2 as a command
+---@param channel integer? 0..3, or -1/-2 for special behaviour
+---@param offset integer?
+---@param length integer?
+---@return integer channel index the sfx was played on
 function sfx(n, channel, offset, length) end
 
 ---Play music starting from pattern N (0..63)
@@ -31,7 +31,7 @@ function sfx(n, channel, offset, length) end
 ---Reserved channels can still play sfx when the channel index is explicitly requested by SFX().
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#MUSIC)
----@param n number 0..63 pattern, -1 to stop music
+---@param n integer 0..63 pattern, -1 to stop music
 ---@param fade_len number? fade time in ms, default 0
 ---@param channel_mask bitfield? bitfield of channels reserved for music only
 function music(n, fade_len, channel_mask) end

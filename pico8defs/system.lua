@@ -169,8 +169,8 @@ function t() end
 ---124  Current working directory
 ---```
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#STAT)
----@param x number
----@param y number? scan code, only for stat(28)
+---@param x integer
+---@param y integer? scan code, only for stat(28)
 ---@return any
 function stat(x, y) end
 
@@ -200,8 +200,8 @@ function stat(x, y) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#EXTCMD)
 ---@param cmd_str string
----@param p1 number?
----@param p2 number?
+---@param p1 integer?
+---@param p2 integer?
 function extcmd(cmd_str, p1, p2) end
 
 --Exists in the changelog but is not included in the manual.
