@@ -3,7 +3,9 @@
 ---YIELD() any number of times, and then resumed again at the same points.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#YIELD)
-function yield() end
+---@param ... any values returned by the CORESUME() that resumed the coroutine
+---@return any ... values passed to the next CORESUME()
+function yield(...) end
 
 ---Create a coroutine for function f.
 ---
@@ -19,8 +21,8 @@ function cocreate(f) end
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#CORESUME)
 ---@param c thread
 ---@param ... any
----@return boolean
----@return string?
+---@return boolean success
+---@return any ... values passed to YIELD() or returned by the function, or an error message on failure
 function coresume(c, ...) end
 
 ---Return the status of coroutine C as a string

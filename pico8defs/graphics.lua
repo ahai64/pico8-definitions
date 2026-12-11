@@ -14,10 +14,10 @@
 ---@param w number
 ---@param h number
 ---@param clip_previous boolean?
----@return number x
----@return number y
----@return number w
----@return number h
+---@return integer x
+---@return integer y
+---@return integer w
+---@return integer h
 function clip(x, y, w, h, clip_previous) end
 
 ---Sets the clipping rectangle in pixels. All drawing operations will be clipped to the rectangle at x, y with a width and height of w,h.
@@ -27,10 +27,10 @@ function clip(x, y, w, h, clip_previous) end
 ---Returns the previous clipping rectangle as 4 values (x, y, w, h).
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#CLIP)
----@return number x
----@return number y
----@return number w
----@return number h
+---@return integer x
+---@return integer y
+---@return integer w
+---@return integer h
 function clip() end
 
 ---Sets the pixel at x, y to colour index COL (0..15).
@@ -48,7 +48,7 @@ function pset(x, y, col) end
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PGET)
 ---@param x number
 ---@param y number
----@return number
+---@return integer
 function pget(x, y) end
 
 ---Set the colour (COL) of a sprite sheet pixel.
@@ -56,7 +56,7 @@ function pget(x, y) end
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SSET)
 ---@param x number
 ---@param y number
----@param col number?
+---@param col integer?
 function sset(x, y, col) end
 
 ---Get the colour (COL) of a sprite sheet pixel.
@@ -64,36 +64,36 @@ function sset(x, y, col) end
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SGET)
 ---@param x number
 ---@param y number
----@return number
+---@return integer
 function sget(x, y) end
 
 ---Set the value of sprite n's flag f.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#FSET)
----@param n number
----@param f number
+---@param n integer
+---@param f integer
 ---@param val boolean
 function fset(n, f, val) end
 
 ---Set the value of sprite n's flag.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#FSET)
----@param n number
+---@param n integer
 ---@param val bitfield
 function fset(n, val) end
 
 ---Get the value (VAL) of all of sprite N's flags as a single bitfield.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#FGET)
----@param n number
+---@param n integer
 ---@return bitfield
 function fget(n) end
 
 ---Get the value of sprite N's flag F.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#FGET)
----@param n number
----@param f number
+---@param n integer
+---@param f integer
 ---@return boolean
 function fget(n, f) end
 
@@ -102,8 +102,8 @@ function fget(n, f) end
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PRINT)
 ---@param str any
 ---@param col number?
----@return number
----@return number
+---@return integer
+---@return integer
 function print(str, col) end
 
 ---Print a string STR and optionally set the draw colour to COL.
@@ -113,8 +113,8 @@ function print(str, col) end
 ---@param x number
 ---@param y number
 ---@param col number?
----@return number
----@return number
+---@return integer
+---@return integer
 function print(str, x, y, col) end
 
 ---Set the cursor position.
@@ -127,8 +127,8 @@ function print(str, x, y, col) end
 ---@param x number
 ---@param y number
 ---@param col number?
----@return number x
----@return number y
+---@return integer x
+---@return integer y
 function cursor(x, y, col) end
 
 ---Set the current colour to be used by drawing functions.
@@ -139,7 +139,7 @@ function cursor(x, y, col) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#COLOR)
 ---@param col number?
----@return number
+---@return integer
 function color(col) end
 
 ---Clear the screen and reset the clipping rectangle.
@@ -147,7 +147,7 @@ function color(col) end
 ---COL defaults to 0 (black)
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#CLS)
----@param col number?
+---@param col integer?
 function cls(col) end
 
 ---Set a screen offset of -x, -y for all drawing operations
@@ -159,8 +159,8 @@ function cls(col) end
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#CAMERA)
 ---@param x number?
 ---@param y number?
----@return number x
----@return number y
+---@return integer x
+---@return integer y
 function camera(x, y) end
 
 ---Draw a circle at x,y with radius r
@@ -273,17 +273,17 @@ function rrectfill(x, y, w, h, r, col) end
 ---- 2: Secondary Palette
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PAL)
----@param c0 number
----@param c1 number
----@param p number?
----@return number
+---@param c0 integer
+---@param c1 integer
+---@param p integer?
+---@return integer
 function pal(c0, c1, p) end
 
 ---assign colours for each entry
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PAL)
 ---@param tbl table
----@param p number?
+---@param p integer?
 function pal(tbl, p) end
 
 ---PAL() with no arguments resets all palettes to system defaults (including transparency values)
@@ -294,20 +294,27 @@ function pal() end
 ---PAL(P) resets a particular palette (0..2) to system defaults
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PAL)
----@param p number
+---@param p integer
 function pal(p) end
 
 ---Set transparency for colour index to T (boolean) Transparency is observed by SPR(), SSPR(), MAP() AND TLINE()
 ---
----When C is the only parameter, it is treated as a bitfield used to set all 16 values.
----
 ---Return the previous transparency of the colour.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PALT)
----@param c number
----@param t boolean?
+---@param c integer
+---@param t boolean
 ---@return boolean
 function palt(c, t) end
+
+---When C is the only parameter, it is treated as a bitfield used to set all 16 values.
+---
+---Return the previous transparency state(bitfield).
+---
+---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#PALT)
+---@param c bitfield
+---@return bitfield
+function palt(c) end
 
 ---PALT() resets to default: all colours opaque except colour 0
 ---
@@ -320,7 +327,7 @@ function palt() end
 ---Draw sprite N (0..255) at position X,Y
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SPR)
----@param n number
+---@param n integer
 ---@param x number
 ---@param y number
 ---@param w number? 1 by default and specify how many sprites wide to blit.
@@ -355,6 +362,6 @@ function sspr(sx, sy, sw, sh, dx, dy, dw, dh, flip_x, flip_y) end
 ---Returns the previous fill pattern.
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#FILLP)
----@param p bitfield P is a bitfield in reading order starting from the highest bit.
+---@param p number? P is a bitfield in reading order starting from the highest bit. Fractional bits set transparency options. Omit to reset.
 ---@return number
 function fillp(p) end
