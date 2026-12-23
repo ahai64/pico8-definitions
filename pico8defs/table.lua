@@ -9,7 +9,7 @@
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#ADD)
 ---@param tbl table
 ---@param val any
----@param index number?
+---@param index integer?
 ---@return any
 function add(tbl, val, index) end
 
@@ -25,7 +25,7 @@ function del(tbl, val) end
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#DELI)
 ---@param tbl table
----@param index number?
+---@param index integer?
 ---@return any
 function deli(tbl, index) end
 
@@ -34,7 +34,7 @@ function deli(tbl, index) end
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#COUNT)
 ---@param tbl table
 ---@param val any?
----@return number
+---@return integer
 function count(tbl, val) end
 
 ---Used in FOR loops to iterate over all items in a table (that have a 1-based integer index), in the order they were added.
@@ -81,7 +81,7 @@ function next(tbl, key) end
 ---Selects from the given parameters.
 ---
 ---[View Online](https://pico-8.fandom.com/wiki/Select)
----@param index number|string Index to return parameters from, or '#' to return number of parameters
+---@param index integer|string Index to return parameters from, or '#' to return number of parameters
 ---@param ... any parameters
 ---@return ... any
 function select(index, ...) end

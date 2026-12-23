@@ -20,8 +20,8 @@
 ---Returns the number of bytes processed (1/8ths included for partial bytes).
 ---
 ---[View Online](https://www.lexaloffle.com/dl/docs/pico-8_manual.html#SERIAL)
----@param channel number
----@param address number
+---@param channel integer
+---@param address integer
 ---@param length number? may be omitted in some call forms (e.g. SERIAL(CLK, 0x4300))
 ---@return number
 function serial(channel, address, length) end
